@@ -1,0 +1,107 @@
+/* 1. Select Variables */
+:root {
+	--bg: black;
+	--card: #1a1a26;
+	--accent: mediumpurple;
+	--border: #34344a;
+	--text: whitesmoke;
+}
+
+
+/* 2. Universal and Body */
+* {
+	box-sizing: border-box;
+	margin: 0px;
+	padding: 0px;
+}
+
+body {
+	background-color: var(--bg);
+	color: var(--text);
+	font-family: system-ui, sans-serif;
+}
+
+
+/* 3. Headers */
+h1 {
+	color: var(--accent);
+	text-align: center;
+	margin: 20px;
+}
+
+h2 {
+	color: var(--accent);
+	margin-top: 20px;
+	margin-bottom: 10px;
+}
+
+
+/* 4. Form */
+form {
+	background-color: var(--card);
+	padding: 25px;
+	border: 1px solid var(--border);
+	border-radius: 15px;
+
+	display: flex;
+	flex-wrap: wrap;
+	gap: 15px;
+	align-items: center;
+}
+
+
+/* 5. Inputs */
+input {
+	padding: 12px;
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	background-color: var(--bg);
+	color: var(--text);
+}
+
+
+/* 6. Buttons */
+button {
+	padding: 10px 15px;
+	border: none;
+	border-radius: 10px;
+	background-color: var(--accent);
+	color: var(--text);
+	cursor: pointer;
+}
+
+button:hover {
+	background-color: purple;
+}
+
+
+/* 7. Table */
+table {
+	margin: 10px;
+	margin-top: 25px;
+
+	width: 100%;
+	border-collapse: collapse;
+	border: 1px solid var(--border);
+	border-radius: 12px;
+}
+
+th, td {
+	padding: 12px;
+	text-align: center;
+}
+
+th {
+	background-color: var(--accent);
+	color: lightgray;
+	text-transform: uppercase;
+}
+
+tr {
+	background-color: var(--card);
+	border-bottom: 1px solid var(--border);
+}
+
+tr:hover {
+	background-color: var(--bg);
+}
