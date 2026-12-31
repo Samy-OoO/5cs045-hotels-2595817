@@ -6,6 +6,7 @@
         // on the server
         $host = 'localhost';
     }
+    
 
     $db = 'np03cs4a250101'; // your username
     $user = 'np03cs4a250101';
